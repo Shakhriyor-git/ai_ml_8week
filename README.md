@@ -80,3 +80,5 @@ python telegram_bot.py
 4. NLP va LLM
 5. MLOps va deployment
 6. Loyiha va portfolio
+
+## This project created by Cloude underguidence Shakhriyor - vibecoding 
